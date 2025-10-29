@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "685048230705",
+    "project_id": "horeca-30113",
+    "storage_bucket": "horeca-30113.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685048230705:android:6d4d72fff598c834ea7610",
+        "android_client_info": {
+          "package_name": "com.example.horeca_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNJd82cWgfQLg7ud8Obhc8dz58beGXQAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
