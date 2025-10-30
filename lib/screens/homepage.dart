@@ -199,7 +199,7 @@ class _HomepageState extends State<Homepage> {
                   ),
                 ),
 
-                const SizedBox(height: 5),
+                const SizedBox(height: 2),
 
                 // ✅ Cuisines
                 const Padding(
@@ -256,7 +256,7 @@ class _HomepageState extends State<Homepage> {
                   ),
                 ),
 
-                const SizedBox(height: 5),
+                const SizedBox(height: 2),
 
                 // ✅ Popular Restaurants (Supabase)
                 const Padding(
@@ -328,7 +328,7 @@ class _HomepageState extends State<Homepage> {
                   ),
                 ),
 
-                const SizedBox(height: 0.5),
+                const SizedBox(height: 0.1),
 
                 // ✅ Offers Section (modified navigation)
                 const Padding(
@@ -340,7 +340,7 @@ class _HomepageState extends State<Homepage> {
                 ),
                 const SizedBox(height: 0.5),
                 SizedBox(
-                  height: 150,
+                  height: 140,
                   child: ListView.builder(
                     scrollDirection: Axis.horizontal,
                     padding: const EdgeInsets.symmetric(horizontal: 15),
@@ -385,7 +385,7 @@ class _HomepageState extends State<Homepage> {
                   ),
                 ),
 
-                const SizedBox(height: 5),
+                const SizedBox(height: 2),
 
                 // ✅ Loyalty Points
                 const Padding(
@@ -430,7 +430,7 @@ class _HomepageState extends State<Homepage> {
                   ),
                 ),
 
-                const SizedBox(height: 4),
+                const SizedBox(height: 2),
               ],
             ),
           ),

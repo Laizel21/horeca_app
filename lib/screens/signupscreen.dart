@@ -81,7 +81,9 @@ class _SignUpScreenState extends State<SignUpScreen> {
         MaterialPageRoute(builder: (_) => const Homepage()),
       );
     } catch (e, stackTrace) {
+      // ignore: avoid_print
       print("Sign up error: $e");
+      // ignore: avoid_print
       print(stackTrace);
 
       if (mounted) {

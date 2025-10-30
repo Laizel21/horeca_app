@@ -142,9 +142,6 @@ class _LoginscreenState extends State<Loginscreen> {
                       children: [
                         /// Title
                         Text(
-
-
-                          
                           'Welcome!',
                           style: TextStyle(
                             fontSize: 30.sp,

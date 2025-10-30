@@ -39,7 +39,7 @@ class MenubarState extends State<Menubar> {
                       text: "Hello ${widget.userName}! ",
                       style: const TextStyle(
                         color: Colors.white,
-                        fontSize: 18,
+                        fontSize: 16,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -47,7 +47,7 @@ class MenubarState extends State<Menubar> {
                       text: "You now have ",
                       style: TextStyle(
                         color: Colors.white,
-                        fontSize: 18,
+                        fontSize: 16,
                         fontWeight: FontWeight.normal,
                       ),
                     ),
